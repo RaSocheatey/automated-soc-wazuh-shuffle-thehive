@@ -1,0 +1,13 @@
+<!-- Correlation: 3 blocked SQLi requests within 60 s => level 12 -->
+<group name="modsecurity,owasp_crs,web_attack,">
+
+  <rule id="100102" level="12" frequency="3" timeframe="60">
+    <if_matched_sid>100100</if_matched_sid>
+    <description>SQL Injection: Repeated HTTP attack blocked by WAF (escalated).</description>
+    <mitre>
+      <id>T1190</id>
+    </mitre>
+    <group>sql_injection_escalated,</group>
+  </rule>
+
+</group>

@@ -1,0 +1,9 @@
+<!-- Cross-site scripting blocked by ModSecurity (CRS rule 941100) -->
+<group name="modsecurity,owasp_crs,web_attack,">
+  <rule id="100101" level="10">
+    <if_sid>1002</if_sid>
+    <regex type="pcre2">\[id "941100"\]</regex>
+    <description>ModSecurity/OWASP CRS detected a Cross-Site Scripting (XSS) attempt.</description>
+    <group>xss,</group>
+  </rule>
+</group>

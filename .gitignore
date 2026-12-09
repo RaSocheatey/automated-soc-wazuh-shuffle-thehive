@@ -1,0 +1,22 @@
+# Secrets and local config - never commit
+.env
+*.env
+*.key
+*.pem
+*.p12
+*secret*
+*password*
+api_keys*
+
+# VM disks and large artifacts
+*.qcow2
+*.vmdk
+*.ova
+*.iso
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

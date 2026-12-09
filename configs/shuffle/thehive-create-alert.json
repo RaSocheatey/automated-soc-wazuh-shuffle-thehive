@@ -1,0 +1,10 @@
+{
+  "title": "[$exec.all_fields.agent.name] $exec.all_fields.rule.description",
+  "description": "Automated alert forwarded from Wazuh (Rule $exec.rule_id, $exec.timestamp). See Wazuh Threat Hunting dashboard for full details.",
+  "type": "wazuh-alert",
+  "source": "Wazuh",
+  "sourceRef": "$exec.id",
+  "severity": 2,
+  "tlp": 2,
+  "tags": ["wazuh", "$exec.rule_id"]
+}

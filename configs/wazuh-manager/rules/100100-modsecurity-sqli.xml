@@ -1,0 +1,11 @@
+<!-- SQL injection blocked by ModSecurity / OWASP CRS -->
+<group name="modsecurity,owasp_crs,web_attack,">
+
+  <rule id="100100" level="10">
+    <if_sid>1002</if_sid>
+    <match>attack-sqli</match>
+    <description>SQL Injection: HTTP attack blocked by WAF.</description>
+    <group>sql_injection,</group>
+  </rule>
+
+</group>
